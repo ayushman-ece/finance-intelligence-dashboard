@@ -1,0 +1,25 @@
+transaction_date,description,category,amount,transaction_type
+2026-09-01,Monthly Salary,Salary,50000,Income
+2026-09-03,Groceries,Food,1200,Expense
+2026-09-08,Restaurant,Food,900,Expense
+2026-09-12,Food Shopping,Food,1100,Expense
+2026-09-20,Weekend Dinner,Food,1300,Expense
+2026-09-05,House Rent,Rent,12000,Expense
+2026-10-01,Monthly Salary,Salary,50000,Income
+2026-10-03,Groceries,Food,1300,Expense
+2026-10-08,Restaurant,Food,1000,Expense
+2026-10-12,Food Shopping,Food,1250,Expense
+2026-10-20,Weekend Dinner,Food,1400,Expense
+2026-10-05,House Rent,Rent,12000,Expense
+2026-11-01,Monthly Salary,Salary,52000,Income
+2026-11-03,Groceries,Food,1200,Expense
+2026-11-08,Restaurant,Food,1100,Expense
+2026-11-12,Food Shopping,Food,1350,Expense
+2026-11-20,Weekend Dinner,Food,1250,Expense
+2026-11-05,House Rent,Rent,12000,Expense
+2026-12-01,Monthly Salary,Salary,52000,Income
+2026-12-03,Groceries,Food,1300,Expense
+2026-12-08,Restaurant,Food,9500,Expense
+2026-12-12,Food Shopping,Food,1200,Expense
+2026-12-20,Weekend Dinner,Food,1400,Expense
+2026-12-05,House Rent,Rent,12000,Expense
